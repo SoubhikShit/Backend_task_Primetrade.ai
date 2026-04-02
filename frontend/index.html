@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Backend Assignment Client</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Backend Assignment Client</h1>
+      <p class="hint">Use this UI to test auth, protected routes, and task CRUD.</p>
+
+      <section class="card">
+        <h2>Auth</h2>
+        <div class="grid two">
+          <input id="name" placeholder="Name (for register)" />
+          <input id="email" placeholder="Email" type="email" />
+          <input id="password" placeholder="Password" type="password" />
+          <input id="apiBase" placeholder="API Base URL" value="http://localhost:5000/api/v1" />
+        </div>
+        <div class="actions">
+          <button id="registerBtn">Register</button>
+          <button id="loginBtn">Login</button>
+          <button id="meBtn">Who Am I</button>
+          <button id="adminBtn">Admin Ping</button>
+          <button id="logoutBtn" class="danger">Logout</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Tasks</h2>
+        <div class="grid two">
+          <input id="taskId" placeholder="Task ID (for update/delete/get)" />
+          <select id="taskStatus">
+            <option value="pending">pending</option>
+            <option value="in-progress">in-progress</option>
+            <option value="done">done</option>
+          </select>
+          <input id="taskTitle" placeholder="Task Title" />
+          <input id="taskDescription" placeholder="Task Description" />
+        </div>
+        <div class="actions">
+          <button id="createTaskBtn">Create</button>
+          <button id="listTaskBtn">List My Tasks</button>
+          <button id="getTaskBtn">Get By ID</button>
+          <button id="updateTaskBtn">Update</button>
+          <button id="deleteTaskBtn" class="danger">Delete</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Response</h2>
+        <pre id="output"></pre>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
